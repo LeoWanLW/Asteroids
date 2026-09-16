@@ -297,7 +297,7 @@ def dates_approach(message) -> None:
                 write_history((date_time, "dates", iau_num, date_fetch, "",
                                message.from_user.id))
             else:
-                mess = "Опасные сближения с Землёй для указанного астероида в 20 - 22\
+                mess = "Опасные сближения с Землёй для указанного астероида в 20 - 22 \
 веках отсутствуют."
                 bot.reply_to(message, mess)
                 write_history((date_time, "dates", iau_num, mess, "",
