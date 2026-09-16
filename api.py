@@ -54,7 +54,7 @@ def get_data_approach(iau_number: str) -> Union[List[list], str]:
     adds = {
         "des": iau_number,
         "date-min": "1901-01-01",
-        "date-max": "2100-01-01",
+        "date-max": "2200-01-01",
         "diameter": "true"
         }
     result = get(query_url, params=adds)

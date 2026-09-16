@@ -268,8 +268,8 @@ def dist_and_diam(message) -> None:
 def reply_to_dates(message):
 
     bot.reply_to(message, "Введите, сохранённый ранее номер интересующего PHAs. Бот \
-выберет даты потенциально опасных сближений астероида с Землёй в двадцатом и двадцать \
-первом столетиях.")
+выберет даты потенциально опасных сближений астероида с Землёй в двадцатом, двадцать \
+первом и втором столетиях.")
 
     bot.register_next_step_handler(message, dates_approach)
 
@@ -280,7 +280,7 @@ def dates_approach(message) -> None:
     учётных номеров имеющихся астероидов и сохраняется в 'iau_numbers_list'. Проверяем
     есть ли в нём номер полученный от пользователя. Если нет - вызываем заново команду,
     при наличии - делаем запрос целевому сайту о сближениях данного астероида с Землёй
-    в 20-м и 21-м веках. Возможные ошибки обрабатываем."""
+    в 20-м - 22-м веках. Возможные ошибки обрабатываем."""
 
     date_time = get_date_time()
     iau_num = message.text
@@ -297,8 +297,8 @@ def dates_approach(message) -> None:
                 write_history((date_time, "dates", iau_num, date_fetch, "",
                                message.from_user.id))
             else:
-                mess = "Опасные сближения с Землёй для указанного астероида в 20-м и \
-21-м веках отсутствуют."
+                mess = "Опасные сближения с Землёй для указанного астероида в 20 - 22\
+веках отсутствуют."
                 bot.reply_to(message, mess)
                 write_history((date_time, "dates", iau_num, mess, "",
                                message.from_user.id))
