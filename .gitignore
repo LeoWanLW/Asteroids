@@ -1,0 +1,23 @@
+
+## Django, Python ##
+.idea/
+__pycache__/
+
+## UV ##
+pyproject.toml
+uv.lock
+
+## PyEnv ##
+.env
+.venv/
+
+## Database ##
+database/
+
+## Git ##
+.git/
+# .gitignore
+
+## Misc ##
+
+

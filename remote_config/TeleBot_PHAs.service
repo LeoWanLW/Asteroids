@@ -1,0 +1,13 @@
+
+[Unit]
+Description=TeleBotPHAs
+After=network.target
+
+[Service]
+User=leowan
+WorkingDirectory=/home/leowan/PyProjects/telebot_phas
+ExecStart=/bin/bash -c 'source /home/leowan/PyProjects/telebot_phas/penv/bin/activate && exec python main.py'
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

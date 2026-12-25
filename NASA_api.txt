@@ -1,0 +1,19 @@
+NASA token:
+Y7PdJdSv5tIlvMleOr5uuzVT44CFvNO9Z1Kn0gNz
+
+Requests:
+
+https://ssd-api.jpl.nasa.gov/cad.api?class=APO&body=Earth&date-min=2024-05-01&date-max=2024-06-30&dist-max=5LD&fullname=true
+
+https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid,name,kind,class,diameter,moid_ld,moid,H,albedo,e,q,ad,per,pha,neo&sort=spkid&sb-kind=a&sb-cdata={"AND":["diameter|GE|1","moid_ld|LE|20"]}
+
+
+site:
+
+https://ssd.jpl.nasa.gov/api.html
+
+https://ssd-api.jpl.nasa.gov/doc/cad.html#sbdb_class_table
+
+https://ssd-api.jpl.nasa.gov/cad.api?kind=a&pha=true&diameter=true&date-min=2024-01-01&date-max=2060-01-01
+
+https://ssd-api.jpl.nasa.gov/cad.api?spk=20001566&fullname=true&date-min=2000-01-01&date-max=2100-01-01
