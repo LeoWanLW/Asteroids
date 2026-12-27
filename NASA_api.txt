@@ -1,5 +1,3 @@
-NASA token:
-Y7PdJdSv5tIlvMleOr5uuzVT44CFvNO9Z1Kn0gNz
 
 Requests:
 
